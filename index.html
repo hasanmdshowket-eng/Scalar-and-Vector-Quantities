@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scalar & Vector Study Notes | บันทึกการเรียนรู้เรื่องสเกลาร์และเวกเตอร์</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Sarabun', sans-serif;
+            background-color: #f8fafc;
+        }
+        .note-container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 2rem;
+        }
+        .card {
+            background-color: white;
+            border-radius: 1rem;
+            padding: 2rem;
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.05), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            margin-bottom: 2rem;
+            border: 1px solid #e5e7eb;
+        }
+        .lang-en {
+            font-family: 'Inter', sans-serif;
+        }
+        .lang-th {
+            font-family: 'Sarabun', sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(45deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="note-container">
+
+        <!-- Header -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold gradient-text lang-en">Scalar & Vector Quantities</h1>
+            <h2 class="text-2xl md:text-3xl font-semibold text-gray-700 mt-2 lang-th">ปริมาณสเกลาร์และเวกเตอร์</h2>
+            <p class="text-gray-500 mt-4 lang-en">A complete guide to understanding physical quantities.</p>
+            <p class="text-gray-500 lang-th">คู่มือทำความเข้าใจปริมาณทางฟิสิกส์</p>
+        </header>
+
+        <!-- What are Physical Quantities? -->
+        <div class="card">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div class="lang-en">
+                    <h3 class="text-2xl font-bold text-gray-800">What are Physical Quantities?</h3>
+                    <p class="mt-2 text-gray-600">In science, a "quantity" is anything that can be measured. We use numbers and units to describe these measurements. They are divided into two main types: Scalar and Vector.</p>
+                </div>
+                <div class="lang-th">
+                    <h3 class="text-2xl font-bold text-gray-800">ปริมาณทางฟิสิกส์คืออะไร?</h3>
+                    <p class="mt-2 text-gray-600">ในทางวิทยาศาสตร์ "ปริมาณ" คือสิ่งใดก็ตามที่สามารถวัดได้ เราใช้ตัวเลขและหน่วยเพื่ออธิบายการวัดเหล่านี้ ซึ่งแบ่งออกเป็นสองประเภทหลัก: สเกลาร์ และ เวกเตอร์</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scalar Quantities -->
+        <div class="card">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h3 class="text-3xl font-bold text-blue-600 lang-en">1. Scalar Quantities</h3>
+                    <h4 class="text-2xl font-semibold text-blue-500 lang-th">ปริมาณสเกลาร์</h4>
+                    <p class="mt-4 text-gray-600 lang-en">These have **only magnitude** (a size or amount). They don't have a direction.</p>
+                    <p class="mt-1 text-gray-600 lang-th">คือปริมาณที่มี **เพียงขนาด** เท่านั้น ไม่มีทิศทางเข้ามาเกี่ยวข้อง</p>
+
+                    <div class="mt-6">
+                        <h5 class="font-bold lang-en text-gray-700">Examples (ตัวอย่าง):</h5>
+                        <ul class="list-disc list-inside mt-2 space-y-2 text-gray-600">
+                            <li><b>Mass (มวล):</b> 5 kg</li>
+                            <li><b>Time (เวลา):</b> 30 seconds</li>
+                            <li><b>Temperature (อุณหภูมิ):</b> 25°C</li>
+                            <li><b>Distance (ระยะทาง):</b> 100 meters</li>
+                            <li><b>Speed (อัตราเร็ว):</b> 80 km/h</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="flex items-center justify-center p-4">
+                    <div class="text-center">
+                        <div class="bg-blue-100 text-blue-800 rounded-full w-40 h-40 flex flex-col items-center justify-center text-4xl font-bold shadow-lg">
+                            50 <span class="text-lg font-medium">kg</span>
+                        </div>
+                        <p class="mt-4 text-gray-500 font-semibold lang-en">Magnitude Only</p>
+                        <p class="text-gray-500 font-semibold lang-th">(มีแต่ขนาด)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Vector Quantities -->
+        <div class="card">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                 <div>
+                    <h3 class="text-3xl font-bold text-purple-600 lang-en">2. Vector Quantities</h3>
+                    <h4 class="text-2xl font-semibold text-purple-500 lang-th">ปริมาณเวกเตอร์</h4>
+                    <p class="mt-4 text-gray-600 lang-en">These have **both magnitude AND direction**. The direction is just as important as the amount.</p>
+                    <p class="mt-1 text-gray-600 lang-th">คือปริมาณที่มี **ทั้งขนาดและทิศทาง** โดยทิศทางมีความสำคัญเท่ากับขนาด</p>
+
+                    <div class="mt-6">
+                        <h5 class="font-bold lang-en text-gray-700">Examples (ตัวอย่าง):</h5>
+                        <ul class="list-disc list-inside mt-2 space-y-2 text-gray-600">
+                            <li><b>Force (แรง):</b> 10 Newtons <i>downward</i></li>
+                            <li><b>Velocity (ความเร็ว):</b> 80 km/h <i>north</i></li>
+                            <li><b>Displacement (การกระจัด):</b> 100 meters <i>east</i></li>
+                            <li><b>Acceleration (ความเร่ง):</b> 9.8 m/s² <i>downward</i></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="flex items-center justify-center p-4">
+                     <div class="text-center">
+                        
+                        <div class="text-purple-800 text-4xl font-bold">
+                            <span>20 N</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-24 inline-block" fill="none" viewBox="0 0 100 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h85l-15-8m15 8l-15 8" /></svg>
+                        </div>
+                        <p class="mt-4 text-gray-500 font-semibold lang-en">Magnitude + Direction</p>
+                        <p class="text-gray-500 font-semibold lang-th">(มีทั้งขนาดและทิศทาง)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Key Differences -->
+        <div class="card">
+            <h3 class="text-2xl font-bold text-center text-gray-800 lang-en">Key Differences at a Glance</h3>
+            <h4 class="text-xl font-semibold text-center text-gray-700 mb-6 lang-th">สรุปข้อแตกต่างที่สำคัญ</h4>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="bg-gray-100">
+                            <th class="p-4 rounded-tl-lg lang-en">Feature (คุณสมบัติ)</th>
+                            <th class="p-4 text-blue-600 font-bold lang-en">Scalar (สเกลาร์)</th>
+                            <th class="p-4 rounded-tr-lg text-purple-600 font-bold lang-en">Vector (เวกเตอร์)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b">
+                            <td class="p-4 font-semibold text-gray-700">Definition (คำจำกัดความ)</td>
+                            <td class="p-4">Magnitude only (มีแต่ขนาด)</td>
+                            <td class="p-4">Magnitude and Direction (มีทั้งขนาดและทิศทาง)</td>
+                        </tr>
+                        <tr class="border-b">
+                            <td class="p-4 font-semibold text-gray-700">Example (ตัวอย่าง)</td>
+                            <td class="p-4">Distance (5 km)</td>
+                            <td class="p-4">Displacement (5 km North)</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-semibold text-gray-700 rounded-bl-lg">Symbol (สัญลักษณ์)</td>
+                            <td class="p-4">A (Normal letter)</td>
+                            <td class="p-4">
+                                <span class="font-bold text-lg">A</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 inline-block -mt-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                                (Arrow on top)
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        
+    </div>
+
+</body>
+</html>
